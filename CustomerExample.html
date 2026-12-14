@@ -38,6 +38,8 @@
         var cust = customer.initWithKey(apiKey);
 
         // make the API Calls
+        // Uncomment postCustomer below to also create a customer (POST /customers).
+        // It is commented out so the example does not add a new customer on every page load.
         //postCustomer(apiKey, cust);
         getCustomer(apiKey, cust);
       });
